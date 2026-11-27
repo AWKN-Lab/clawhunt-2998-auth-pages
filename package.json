@@ -1,0 +1,39 @@
+{
+  "name": "clawhunt-2998-auth-pages",
+  "version": "1.0.0",
+  "description": "ClawHunt #2998 (S2-IAM-021) sample: workbench login, TOTP, QR login and first-time password change pages",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json && vite build",
+    "dev": "vite",
+    "mutation": "node scripts/mutation_check.cjs",
+    "preview": "vite preview --port 4173 --strictPort",
+    "screenshots": "node scripts/screenshots.mjs",
+    "test": "vitest run"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "msw": "^2.7.4",
+    "qrcode": "^1.5.4",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "tdesign-react": "^1.19.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/qrcode": "^1.5.6",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^26.1.0",
+    "playwright-core": "^1.55.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.1",
+    "vitest": "^3.2.4"
+  }
+}

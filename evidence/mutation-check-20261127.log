@@ -1,0 +1,15 @@
+
+> clawhunt-2998-auth-pages@1.0.0 mutation
+> node scripts/mutation_check.cjs
+
+=== A 相：全量测试 ===
+A 相：exit=0，通过 16 项
+=== B1 相：tokenStore 写入 localStorage，AC4 应变红 ===
+B1 相：exit=1（预期非 0）
+=== B2 相：TOTP 粘贴后不自动提交，AC2 应变红 ===
+B2 相：exit=1（预期非 0）
+=== C 相：全量测试（恢复后）===
+C 相：exit=0，通过 16 项
+MUTATION CHECK: PASS
+tokenStore SHA256（变异前后一致）: 315024ece6d53c5095a6192a92e2cf0e60f1e26b9f88cf3af2e113e357511c91
+TotpPage SHA256（变异前后一致）: 21e238c6be32ee708d1b10d00e0788972728a9c9cb55661067419634110a8cdf
